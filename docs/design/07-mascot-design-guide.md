@@ -69,16 +69,16 @@ Padronização das reações emocionais do mascote em estados do sistema, fluxos
 
 ---
 
-## 5. Kit de Stickers (Redes Sociais e Apresentações)
+## 5. Kit de Stickers (Redes Sociais)
 
-Conjunto oficial com **10 stickers** organizados em grade paisagem (`5×2`) com espaçamento uniforme e recorte branco (*die-cut*) para aplicação em slides, carrosséis, Stories e comunidades.
+Conjunto oficial com **10 stickers** organizados em grade paisagem (`5×2`) com espaçamento uniforme e recorte branco (*die-cut*) para aplicação em carrosséis, Stories e comunidades.
 
 ### Catálogo de Stickers
 
 | # | Legenda | Pose / Elemento | Uso em Apresentações (Slides/Pitch) | Uso em Redes Sociais e Comunidade |
 | :-: | :--- | :--- | :--- | :--- |
 | **01** | **BORA!** | Acenando com estrelas | Slide de abertura, transição para demo ou CTA | Abertura de inscrições, desafios e Stories |
-| **02** | **IDEIA!** | Lâmpada acesa em `#A8E0CA` | Proposta de valor, solução ou *insight* principal | Dicas de IA, curiosidades técnicas e novidades |
+| **02** | ** BOA IDEIA!** | Lâmpada acesa em `#A8E0CA` | Proposta de valor, solução ou *insight* principal | Dicas de IA, curiosidades técnicas e novidades |
 | **03** | **DICA** | Piscando e apontando para cima | Caixas de observação, atalhos e boas práticas | Carrosséis educativos e posts "salve para depois" |
 | **04** | **PARABÉNS!** | Braços erguidos com confetes | Marcos alcançados, resultados e encerramento | Certificados, conquistas de alunos e vitórias |
 | **05** | **FOCO TOTAL** | Segurando o lápis gigante | Metodologia, cronograma e arquitetura técnica | Rotina de estudos, produtividade e bastidores |
@@ -113,11 +113,11 @@ Conjunto oficial com **10 stickers** organizados em grade paisagem (`5×2`) com 
 
 ---
 
-## 7. Estrutura Sugerida no Repositório
+## 7. Estrutura no Repositório
 
 ```text
 assets/
-└── mascot/
+└── mascote/
     ├── brand-sheet/
     │   ├── mascot-design-sheet.png
     │   └── mascot-3d-hero.png
