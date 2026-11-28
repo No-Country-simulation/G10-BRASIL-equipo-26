@@ -78,7 +78,7 @@ Conjunto oficial com **10 stickers** organizados em grade paisagem (`5×2`) com 
 | # | Legenda | Pose / Elemento | Uso em Apresentações (Slides/Pitch) | Uso em Redes Sociais e Comunidade |
 | :-: | :--- | :--- | :--- | :--- |
 | **01** | **BORA!** | Acenando com estrelas | Slide de abertura, transição para demo ou CTA | Abertura de inscrições, desafios e Stories |
-| **02** | ** BOA IDEIA!** | Lâmpada acesa em `#A8E0CA` | Proposta de valor, solução ou *insight* principal | Dicas de IA, curiosidades técnicas e novidades |
+| **02** | **BOA IDEIA!** | Lâmpada acesa em `#A8E0CA` | Proposta de valor, solução ou *insight* principal | Dicas de IA, curiosidades técnicas e novidades |
 | **03** | **DICA** | Piscando e apontando para cima | Caixas de observação, atalhos e boas práticas | Carrosséis educativos e posts "salve para depois" |
 | **04** | **PARABÉNS!** | Braços erguidos com confetes | Marcos alcançados, resultados e encerramento | Certificados, conquistas de alunos e vitórias |
 | **05** | **FOCO TOTAL** | Segurando o lápis gigante | Metodologia, cronograma e arquitetura técnica | Rotina de estudos, produtividade e bastidores |
