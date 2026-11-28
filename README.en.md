@@ -21,6 +21,7 @@
 </p>
 
 > **Live MVP (Streamlit Cloud):** [https://mentoria-tech.streamlit.app/](https://mentoria-tech.streamlit.app/)
+> **Official Digital Card (Pitch, FAQ & Links):** [https://link.encontrodagua.com/r/mentoria-tech?lang=en](https://link.encontrodagua.com/r/mentoria-tech?lang=en)
 
 ---
 

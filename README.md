@@ -21,6 +21,7 @@
 </p>
 
 > **Acesse o MVP Online (Streamlit Cloud):** [https://mentoria-tech.streamlit.app/](https://mentoria-tech.streamlit.app/)
+> **Cartão Digital Oficial (Pitch, FAQ & Links):** [https://link.encontrodagua.com/r/mentoria-tech](https://link.encontrodagua.com/r/mentoria-tech)
 
 ---
 
